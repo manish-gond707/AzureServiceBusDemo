@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AzureBus.Producer", "AzureBus.Producer\AzureBus.Producer.csproj", "{D7A530AE-34EA-425B-83A1-022E4816F876}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AzureBus.Consumer", "AzureBus.Consumer\AzureBus.Consumer.csproj", "{4419BB8B-7944-4D52-BEA1-500961A8ACD4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D7A530AE-34EA-425B-83A1-022E4816F876}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D7A530AE-34EA-425B-83A1-022E4816F876}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D7A530AE-34EA-425B-83A1-022E4816F876}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D7A530AE-34EA-425B-83A1-022E4816F876}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4419BB8B-7944-4D52-BEA1-500961A8ACD4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4419BB8B-7944-4D52-BEA1-500961A8ACD4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4419BB8B-7944-4D52-BEA1-500961A8ACD4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4419BB8B-7944-4D52-BEA1-500961A8ACD4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6F164B92-9C7B-4C2B-97E3-B2E0B2D7A7B6}
+	EndGlobalSection
+EndGlobal
